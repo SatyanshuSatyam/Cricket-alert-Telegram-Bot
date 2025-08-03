@@ -1,0 +1,2144 @@
+2025-07-07 23:44:05,948 - __main__ - ERROR - Fatal error: expected 'except' or 'finally' block (main.py, line 103)
+2025-07-07 23:44:05,948 - bot_manager - INFO - Removed PID and lock files
+2025-07-07 23:46:54,509 - __main__ - INFO - Starting Cricket Telegram Bot...
+2025-07-07 23:46:54,509 - bot_manager - INFO - Created PID file: data\cricket_bot.pid
+2025-07-07 23:46:55,379 - database - INFO - Database initialized successfully
+2025-07-07 23:46:55,379 - main - INFO - Starting update loop...
+2025-07-07 23:46:55,379 - cricket_api - INFO - No subscribed matches, skipping live score API call
+2025-07-07 23:46:55,385 - database - INFO - Database cleanup completed
+2025-07-07 23:46:55,386 - notification_manager - INFO - Notification cleanup completed
+2025-07-07 23:46:56,062 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getMe "HTTP/1.1 200 OK"
+2025-07-07 23:46:56,062 - telegram.ext.Application - INFO - Application started
+2025-07-07 23:46:56,275 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/deleteWebhook "HTTP/1.1 200 OK"
+2025-07-07 23:46:56,275 - main - INFO - Cricket Bot started successfully!
+2025-07-07 23:47:06,897 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:47:11,689 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:47:11,706 - database - INFO - User 851320187 added/updated
+2025-07-07 23:47:12,490 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-07 23:47:15,632 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:47:16,014 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-07 23:47:17,840 - cricket_api - INFO - API call successful: matches (Calls today: 1)
+2025-07-07 23:47:17,855 - cricket_api - INFO - Filtered 25 matches to 0 current/upcoming matches
+2025-07-07 23:47:18,232 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-07 23:47:25,850 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:47:36,064 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:47:46,274 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:47:56,483 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:48:06,699 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:48:16,910 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:48:27,122 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:48:37,333 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:48:47,547 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:48:57,764 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:49:07,978 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:49:18,191 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:49:28,401 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:49:38,615 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:49:48,825 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:49:59,034 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:50:09,250 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:50:19,461 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:50:29,673 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:50:39,888 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:50:50,105 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:51:00,330 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:51:10,602 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:51:20,815 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:51:31,026 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:51:41,237 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:51:51,558 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:51:55,395 - cricket_api - INFO - No subscribed matches, skipping live score API call
+2025-07-07 23:52:01,771 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:52:11,984 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:52:22,197 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:52:32,410 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:52:42,627 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:52:52,840 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:53:03,053 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:53:13,264 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:53:23,523 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:53:33,767 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:53:43,977 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:53:54,186 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:54:04,487 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:54:14,703 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:54:24,957 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:54:35,170 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:54:45,384 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:54:55,599 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:55:05,810 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:55:16,021 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:55:26,232 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:55:27,480 - __main__ - INFO - Received signal 2, shutting down...
+2025-07-07 23:55:27,483 - bot_manager - INFO - Removed PID and lock files
+2025-07-07 23:55:27,484 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2025-07-07 23:55:27,484 - telegram.ext.Application - INFO - Application.stop() complete
+2025-07-07 23:55:27,485 - main - INFO - Bot stopped successfully
+2025-07-07 23:55:36,544 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:55:46,748 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:57:06,404 - __main__ - INFO - Starting Cricket Telegram Bot...
+2025-07-07 23:57:06,404 - bot_manager - INFO - Created PID file: data\cricket_bot.pid
+2025-07-07 23:57:07,289 - database - INFO - Database initialized successfully
+2025-07-07 23:57:07,289 - main - INFO - Starting update loop...
+2025-07-07 23:57:07,289 - cricket_api - INFO - No subscribed matches, skipping live score API call
+2025-07-07 23:57:07,295 - database - INFO - Database cleanup completed
+2025-07-07 23:57:07,295 - notification_manager - INFO - Notification cleanup completed
+2025-07-07 23:57:08,040 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getMe "HTTP/1.1 200 OK"
+2025-07-07 23:57:08,040 - telegram.ext.Application - INFO - Application started
+2025-07-07 23:57:08,244 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/deleteWebhook "HTTP/1.1 200 OK"
+2025-07-07 23:57:08,244 - main - INFO - Cricket Bot started successfully!
+2025-07-07 23:57:18,668 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:57:18,678 - database - INFO - User 851320187 added/updated
+2025-07-07 23:57:19,493 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-07 23:57:22,239 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:57:22,624 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-07 23:57:24,160 - cricket_api - INFO - API call successful: matches (Calls today: 1)
+2025-07-07 23:57:24,169 - cricket_api - INFO - Filtered 25 matches to 0 current/upcoming matches
+2025-07-07 23:57:24,732 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-07 23:57:32,447 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:57:42,646 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:57:52,849 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:58:03,065 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:58:13,270 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:58:23,473 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:58:33,682 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:58:43,884 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:58:54,086 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:59:04,289 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:59:14,493 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:59:24,694 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:59:34,891 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:59:45,096 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-07 23:59:55,311 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:00:05,511 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:00:15,721 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:00:23,214 - __main__ - INFO - Received signal 2, shutting down...
+2025-07-08 00:00:23,216 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:00:23,216 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2025-07-08 00:00:23,216 - telegram.ext.Application - INFO - Application.stop() complete
+2025-07-08 00:00:23,216 - main - INFO - Bot stopped successfully
+2025-07-08 00:00:24,545 - __main__ - INFO - Received signal 2, shutting down...
+2025-07-08 00:00:24,545 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:00:24,545 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-14' coro=<CricketBot.stop_bot() done, defined at C:\Users\satya\Downloads\cricket-telegram-bot (3)\main.py:483> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "C:\Users\satya\Downloads\cricket-telegram-bot (3)\main.py", line 486, in stop_bot
+    await self.application.stop()
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_application.py", line 650, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+2025-07-08 00:00:24,764 - __main__ - INFO - Received signal 2, shutting down...
+2025-07-08 00:00:24,767 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:00:24,767 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-15' coro=<CricketBot.stop_bot() done, defined at C:\Users\satya\Downloads\cricket-telegram-bot (3)\main.py:483> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "C:\Users\satya\Downloads\cricket-telegram-bot (3)\main.py", line 486, in stop_bot
+    await self.application.stop()
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_application.py", line 650, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+2025-07-08 00:00:24,981 - __main__ - INFO - Received signal 2, shutting down...
+2025-07-08 00:00:24,981 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:00:24,981 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-16' coro=<CricketBot.stop_bot() done, defined at C:\Users\satya\Downloads\cricket-telegram-bot (3)\main.py:483> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "C:\Users\satya\Downloads\cricket-telegram-bot (3)\main.py", line 486, in stop_bot
+    await self.application.stop()
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_application.py", line 650, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+2025-07-08 00:00:25,184 - __main__ - INFO - Received signal 2, shutting down...
+2025-07-08 00:00:25,184 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:00:25,184 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-17' coro=<CricketBot.stop_bot() done, defined at C:\Users\satya\Downloads\cricket-telegram-bot (3)\main.py:483> exception=RuntimeError('This Application is not running!')>
+Traceback (most recent call last):
+  File "C:\Users\satya\Downloads\cricket-telegram-bot (3)\main.py", line 486, in stop_bot
+    await self.application.stop()
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_application.py", line 650, in stop
+    raise RuntimeError("This Application is not running!")
+RuntimeError: This Application is not running!
+2025-07-08 00:00:25,924 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:00:36,127 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:00:46,326 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:00:56,524 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:01:06,731 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:01:16,949 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:01:27,149 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:01:37,354 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:01:47,568 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:01:57,775 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:02:07,980 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:02:18,189 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:02:28,415 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:02:38,616 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:02:48,821 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:02:59,024 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:03:09,229 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:03:19,434 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:03:29,639 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:03:39,894 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:03:50,099 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:04:00,300 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:04:10,510 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:04:20,714 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:04:30,920 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:04:41,237 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:04:51,444 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:05:01,648 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:05:11,853 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:05:28,823 - __main__ - INFO - Starting Cricket Telegram Bot...
+2025-07-08 00:05:28,824 - bot_manager - INFO - Created PID file: data\cricket_bot.pid
+2025-07-08 00:05:29,727 - database - INFO - Database initialized successfully
+2025-07-08 00:05:29,727 - main - INFO - Starting update loop...
+2025-07-08 00:05:29,729 - main - INFO - No subscribed matches, skipping update
+2025-07-08 00:05:29,730 - database - INFO - Database cleanup completed
+2025-07-08 00:05:29,730 - notification_manager - INFO - Notification cleanup completed
+2025-07-08 00:05:30,443 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getMe "HTTP/1.1 200 OK"
+2025-07-08 00:05:30,444 - telegram.ext.Application - INFO - Application started
+2025-07-08 00:05:30,645 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/deleteWebhook "HTTP/1.1 200 OK"
+2025-07-08 00:05:30,645 - main - INFO - Cricket Bot started successfully!
+2025-07-08 00:05:35,659 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:05:35,676 - database - INFO - User 851320187 added/updated
+2025-07-08 00:05:36,565 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:05:40,109 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:05:40,494 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:05:42,162 - cricket_api - INFO - API call successful: currentMatches (Calls today: 1)
+2025-07-08 00:05:42,162 - cricket_api - INFO - Found 13 current matches
+2025-07-08 00:05:42,162 - cricket_api - INFO - Filtered 13 matches to 13 relevant matches
+2025-07-08 00:05:42,565 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:05:50,317 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:06:00,525 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:06:10,730 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:06:20,938 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:06:31,144 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:06:39,310 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:06:40,175 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-07-08 00:06:40,575 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/editMessageText "HTTP/1.1 200 OK"
+2025-07-08 00:06:40,575 - main - ERROR - Error in matches command: 'NoneType' object has no attribute 'reply_text'
+2025-07-08 00:06:49,350 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:06:50,125 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:06:51,408 - cricket_api - INFO - API call successful: currentMatches (Calls today: 1)
+2025-07-08 00:06:51,408 - cricket_api - INFO - Found 13 current matches
+2025-07-08 00:06:51,408 - cricket_api - INFO - Filtered 13 matches to 13 relevant matches
+2025-07-08 00:06:51,796 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:06:54,294 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:06:54,660 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-07-08 00:06:54,678 - telegram.ext.Application - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_application.py", line 1234, in process_update
+    await coroutine
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\Downloads\cricket-telegram-bot (3)\main.py", line 415, in handle_callback
+    await self.status_command(update, context)
+  File "C:\Users\satya\Downloads\cricket-telegram-bot (3)\main.py", line 320, in status_command
+    await update.message.reply_text(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'reply_text'
+2025-07-08 00:07:04,510 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:07:14,713 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:07:24,923 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:07:35,120 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:07:45,332 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:07:45,526 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:07:46,611 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:07:47,991 - cricket_api - INFO - API call successful: currentMatches (Calls today: 1)
+2025-07-08 00:07:47,991 - cricket_api - INFO - Found 13 current matches
+2025-07-08 00:07:47,991 - cricket_api - INFO - Filtered 13 matches to 13 relevant matches
+2025-07-08 00:07:48,385 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:07:55,738 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:08:05,944 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:08:16,139 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:08:26,357 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:08:36,561 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:08:46,770 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:08:56,974 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:09:07,269 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:09:17,477 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:09:27,681 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:09:37,992 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:09:48,199 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:09:58,407 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:10:08,610 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:10:18,811 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:10:29,021 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:10:29,730 - main - INFO - No subscribed matches, skipping update
+2025-07-08 00:10:39,230 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:10:49,470 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:10:59,678 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:11:09,885 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:11:20,092 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:11:30,296 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:11:40,565 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:11:50,811 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:12:01,020 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:12:11,226 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:12:21,434 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:12:31,637 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:12:41,845 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:12:52,050 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:13:02,250 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:13:12,461 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:13:22,695 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:13:32,893 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:13:43,104 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:13:53,307 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:14:03,512 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:14:13,719 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:14:23,921 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:14:34,125 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:14:44,334 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:14:54,543 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:15:04,761 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:15:14,970 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:15:25,257 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:15:29,728 - main - INFO - No subscribed matches, skipping update
+2025-07-08 00:15:35,584 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:15:45,793 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:15:56,068 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:16:06,298 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:16:16,547 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:16:26,758 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:16:36,962 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:16:47,170 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:16:57,374 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:17:07,577 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:17:17,782 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:17:27,987 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:17:38,262 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:17:48,472 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:17:58,678 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:18:08,882 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:18:19,122 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:18:29,325 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:18:39,529 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:18:49,735 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:18:59,937 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:19:10,145 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:19:20,351 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:19:30,554 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:19:40,763 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:19:50,967 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:20:01,220 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:20:11,421 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:20:21,631 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:20:29,740 - main - INFO - No subscribed matches, skipping update
+2025-07-08 00:20:31,839 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:20:42,043 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:20:52,250 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:21:02,457 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:21:12,667 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:21:22,870 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:21:33,076 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:21:59,128 - __main__ - INFO - Starting Cricket Telegram Bot...
+2025-07-08 00:21:59,129 - bot_manager - INFO - Created PID file: data\cricket_bot.pid
+2025-07-08 00:21:59,980 - database - INFO - Database initialized successfully
+2025-07-08 00:21:59,981 - main - INFO - Starting update loop...
+2025-07-08 00:21:59,981 - main - INFO - No subscribed matches, skipping update
+2025-07-08 00:21:59,982 - database - INFO - Database cleanup completed
+2025-07-08 00:21:59,982 - notification_manager - INFO - Notification cleanup completed
+2025-07-08 00:22:00,693 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getMe "HTTP/1.1 200 OK"
+2025-07-08 00:22:00,693 - telegram.ext.Application - INFO - Application started
+2025-07-08 00:22:00,896 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/deleteWebhook "HTTP/1.1 200 OK"
+2025-07-08 00:22:00,897 - main - INFO - Cricket Bot started successfully!
+2025-07-08 00:22:09,985 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:22:09,995 - database - INFO - User 851320187 added/updated
+2025-07-08 00:22:10,801 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:22:20,210 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:22:30,421 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:22:39,333 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:22:40,200 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:22:41,859 - cricket_api - INFO - API call successful: currentMatches (Calls today: 1)
+2025-07-08 00:22:41,859 - cricket_api - INFO - Found 13 current matches
+2025-07-08 00:22:41,863 - cricket_api - INFO - Filtered 13 matches to 13 relevant matches
+2025-07-08 00:22:41,864 - main - ERROR - Error in matches command: 'CricketBot' object has no attribute '_format_simple_match'
+2025-07-08 00:22:42,257 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:22:49,552 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:22:59,803 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:23:10,016 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:23:20,228 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:23:30,440 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:23:31,945 - __main__ - INFO - Received signal 2, shutting down...
+2025-07-08 00:23:31,946 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:23:40,651 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:23:50,908 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:24:01,121 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:24:11,332 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:24:21,541 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:24:31,754 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:24:42,023 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:24:52,231 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:25:02,440 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:25:12,655 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:25:22,865 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:25:33,074 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:25:43,285 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:25:53,512 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:26:03,724 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:26:13,934 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:26:24,214 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:26:34,424 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:26:44,633 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:26:54,849 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:27:05,060 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:27:15,272 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:27:25,483 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:27:35,697 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:27:45,906 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:27:56,164 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:28:06,374 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:28:16,586 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:28:26,795 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:28:37,132 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:28:47,369 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:28:57,578 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:29:07,788 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:29:18,059 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:29:28,270 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:29:38,573 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:29:48,784 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:29:58,995 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:30:09,286 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:30:19,495 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:30:29,708 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:30:40,034 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:30:50,246 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:31:10,273 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:10,274 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:11,471 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:11,472 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:12,991 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:12,992 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:15,250 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:15,250 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:35,677 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:35,677 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:45,635 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:31:45,635 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:20,985 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:20,986 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:21,999 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:21,999 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:38,187 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:38,188 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:39,197 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:39,197 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:40,707 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:40,709 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:43,003 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:43,003 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:46,382 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:46,383 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:51,465 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:51,465 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:59,083 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:32:59,083 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:33:10,495 - telegram.ext.Updater - ERROR - Error while getting Updates: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:33:10,495 - telegram.ext.Updater - ERROR - Exception happened while polling for updates.
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 66, in map_httpcore_exceptions
+    yield
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 366, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 216, in handle_async_request
+    raise exc from None
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection_pool.py", line 196, in handle_async_request
+    response = await connection.handle_async_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 99, in handle_async_request
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 76, in handle_async_request
+    stream = await self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_async\connection.py", line 122, in _connect
+    stream = await self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\auto.py", line 30, in connect_tcp
+    return await self._backend.connect_tcp(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_backends\anyio.py", line 114, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 268, in do_request
+    res = await self._client.request(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1530, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1617, in send
+    response = await self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1645, in _send_handling_auth
+    response = await self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1682, in _send_handling_redirects
+    response = await self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_client.py", line 1719, in _send_single_request
+    response = await transport.handle_async_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 365, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Program Files\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\httpx\_transports\default.py", line 83, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 688, in _network_loop_retry
+    if not await action_cb():
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 384, in polling_action_cb
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_updater.py", line 373, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 3584, in get_updates
+    await self._post(
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\ext\_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 340, in _request_wrapper
+    raise exc
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_baserequest.py", line 330, in _request_wrapper
+    code, payload = await self.do_request(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\satya\AppData\Roaming\Python\Python312\site-packages\telegram\request\_httpxrequest.py", line 292, in do_request
+    raise NetworkError(f"httpx.{err.__class__.__name__}: {err}") from err
+telegram.error.NetworkError: httpx.ConnectError: [Errno 11001] getaddrinfo failed
+2025-07-08 00:33:43,095 - __main__ - INFO - Starting Cricket Telegram Bot...
+2025-07-08 00:33:43,098 - bot_manager - INFO - Created PID file: data\cricket_bot.pid
+2025-07-08 00:33:43,998 - database - INFO - Database initialized successfully
+2025-07-08 00:33:46,455 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getMe "HTTP/1.1 200 OK"
+2025-07-08 00:33:46,456 - telegram.ext.Application - INFO - Application started
+2025-07-08 00:33:46,668 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/deleteWebhook "HTTP/1.1 200 OK"
+2025-07-08 00:33:46,669 - main - INFO - Cricket Bot started successfully!
+2025-07-08 00:33:46,669 - main - ERROR - Error in start_bot: 'CricketBot' object has no attribute 'update_loop'
+2025-07-08 00:33:46,669 - main - INFO - Stopping bot gracefully...
+2025-07-08 00:33:48,222 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:33:48,222 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2025-07-08 00:33:48,222 - telegram.ext.Application - INFO - Application.stop() complete
+2025-07-08 00:33:48,222 - main - INFO - Bot stopped successfully
+2025-07-08 00:34:02,843 - __main__ - INFO - Received signal 2, initiating shutdown...
+2025-07-08 00:34:02,843 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:34:02,843 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:34:59,171 - __main__ - INFO - Starting Cricket Telegram Bot...
+2025-07-08 00:34:59,171 - bot_manager - INFO - Created PID file: data\cricket_bot.pid
+2025-07-08 00:35:00,004 - database - INFO - Database initialized successfully
+2025-07-08 00:35:00,782 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getMe "HTTP/1.1 200 OK"
+2025-07-08 00:35:00,782 - telegram.ext.Application - INFO - Application started
+2025-07-08 00:35:00,975 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/deleteWebhook "HTTP/1.1 200 OK"
+2025-07-08 00:35:00,975 - main - INFO - Cricket Bot started successfully!
+2025-07-08 00:35:00,975 - main - ERROR - Error in start_bot: 'CricketBot' object has no attribute 'update_loop'
+2025-07-08 00:35:00,975 - main - INFO - Stopping bot gracefully...
+2025-07-08 00:35:01,605 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:35:01,605 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2025-07-08 00:35:01,605 - telegram.ext.Application - INFO - Application.stop() complete
+2025-07-08 00:35:01,605 - main - INFO - Bot stopped successfully
+2025-07-08 00:42:14,505 - __main__ - INFO - Received signal 2, initiating shutdown...
+2025-07-08 00:42:14,506 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:42:14,507 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:42:18,790 - __main__ - INFO - Starting Cricket Telegram Bot...
+2025-07-08 00:42:18,792 - bot_manager - INFO - Created PID file: data\cricket_bot.pid
+2025-07-08 00:42:19,625 - database - INFO - Database initialized successfully
+2025-07-08 00:42:20,360 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getMe "HTTP/1.1 200 OK"
+2025-07-08 00:42:20,360 - telegram.ext.Application - INFO - Application started
+2025-07-08 00:42:20,566 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/deleteWebhook "HTTP/1.1 200 OK"
+2025-07-08 00:42:20,566 - main - INFO - Cricket Bot started successfully!
+2025-07-08 00:42:20,570 - main - INFO - Starting update loop...
+2025-07-08 00:42:20,570 - main - INFO - No subscribed matches, skipping update
+2025-07-08 00:42:20,572 - database - INFO - Database cleanup completed
+2025-07-08 00:42:20,572 - notification_manager - INFO - Notification cleanup completed
+2025-07-08 00:42:21,361 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:42:21,368 - database - INFO - User 851320187 added/updated
+2025-07-08 00:42:21,760 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:42:26,041 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:42:26,055 - database - INFO - User 851320187 added/updated
+2025-07-08 00:42:26,452 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:42:28,346 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:42:28,753 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:42:30,536 - cricket_api - INFO - API call successful: currentMatches (Calls today: 1)
+2025-07-08 00:42:30,536 - cricket_api - INFO - Found 13 current matches
+2025-07-08 00:42:30,539 - cricket_api - INFO - Filtered 13 matches to 13 relevant matches
+2025-07-08 00:42:30,920 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:42:38,561 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:42:48,821 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:42:59,024 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:43:09,307 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:43:17,446 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:43:18,342 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-07-08 00:43:19,946 - cricket_api - INFO - API call successful: currentMatches (Calls today: 1)
+2025-07-08 00:43:19,946 - cricket_api - INFO - Found 13 current matches
+2025-07-08 00:43:19,946 - cricket_api - INFO - Filtered 13 matches to 13 relevant matches
+2025-07-08 00:43:20,316 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/editMessageText "HTTP/1.1 200 OK"
+2025-07-08 00:43:26,153 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:43:27,147 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:43:28,434 - cricket_api - INFO - API call successful: currentMatches (Calls today: 1)
+2025-07-08 00:43:28,434 - cricket_api - INFO - Found 13 current matches
+2025-07-08 00:43:28,434 - cricket_api - INFO - Filtered 13 matches to 13 relevant matches
+2025-07-08 00:43:28,836 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:43:36,437 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:43:37,098 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:43:38,155 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-07-08 00:43:39,476 - cricket_api - INFO - API call successful: currentMatches (Calls today: 1)
+2025-07-08 00:43:39,476 - cricket_api - INFO - Found 13 current matches
+2025-07-08 00:43:39,488 - cricket_api - INFO - Filtered 13 matches to 13 relevant matches
+2025-07-08 00:43:39,496 - database - INFO - User 851320187 subscribed to match 5c86432a-62a1-43bf-8c89-953b63df8716
+2025-07-08 00:43:39,887 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/editMessageText "HTTP/1.1 200 OK"
+2025-07-08 00:43:47,311 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:43:48,599 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:43:49,403 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:43:50,677 - cricket_api - INFO - API call successful: currentMatches (Calls today: 1)
+2025-07-08 00:43:50,677 - cricket_api - INFO - Found 1 subscribed live matches
+2025-07-08 00:43:51,080 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:43:58,818 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:43:59,062 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:43:59,894 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/sendMessage "HTTP/1.1 200 OK"
+2025-07-08 00:44:09,278 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:44:19,564 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:44:29,810 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:44:40,038 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:44:50,244 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:45:00,483 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:45:10,698 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:45:20,923 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:45:31,136 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:45:41,369 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:45:51,582 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:46:01,793 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:46:02,287 - __main__ - INFO - Received signal 2, initiating shutdown...
+2025-07-08 00:46:02,288 - bot_manager - INFO - Removed PID and lock files
+2025-07-08 00:46:12,005 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:46:22,239 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:46:32,450 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:46:42,646 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:46:52,903 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:47:03,115 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:47:13,325 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:47:23,555 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:47:33,786 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:47:43,991 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:47:54,198 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:48:04,403 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:48:14,654 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:48:24,857 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:48:35,056 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:48:45,330 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:48:55,540 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-07-08 00:49:05,805 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-08-03 12:32:19,903 - __main__ - INFO - Starting Cricket Telegram Bot...
+2025-08-03 12:32:19,904 - bot_manager - INFO - Created PID file: data\cricket_bot.pid
+2025-08-03 12:32:20,727 - database - INFO - Database initialized successfully
+2025-08-03 12:32:22,045 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getMe "HTTP/1.1 200 OK"
+2025-08-03 12:32:22,046 - telegram.ext.Application - INFO - Application started
+2025-08-03 12:32:22,230 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/deleteWebhook "HTTP/1.1 200 OK"
+2025-08-03 12:32:22,231 - main - INFO - Cricket Bot started successfully!
+2025-08-03 12:32:22,232 - main - INFO - Starting update loop...
+2025-08-03 12:32:22,265 - database - INFO - Database cleanup completed
+2025-08-03 12:32:22,265 - notification_manager - INFO - Notification cleanup completed
+2025-08-03 12:32:23,226 - cricket_api - INFO - API call successful: currentMatches (Calls today: 1)
+2025-08-03 12:32:23,227 - cricket_api - INFO - Found 0 subscribed live matches
+2025-08-03 12:32:33,080 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
+2025-08-03 12:32:39,977 - __main__ - INFO - Received signal 2, initiating shutdown...
+2025-08-03 12:32:39,978 - bot_manager - INFO - Removed PID and lock files
+2025-08-03 12:32:40,556 - __main__ - INFO - Received signal 2, initiating shutdown...
+2025-08-03 12:32:40,557 - bot_manager - INFO - Removed PID and lock files
+2025-08-03 12:32:43,267 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7747659483:AAERZBi_B5w4HYjWB6wQADzOmjMVo1ajXAY/getUpdates "HTTP/1.1 200 OK"
